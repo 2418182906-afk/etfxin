@@ -45,7 +45,6 @@ HTML_OUT_PATH = os.path.join(BASE_DIR, "etf_share_tracker.html")
 START_DATE = "2024-01-02"
 
 INDICES_META = [
-    {"code": "sh000001", "name": "上证指数", "group": "上证指数", "color": "#d9480f"},
     {"code": "sh000688", "name": "科创50指数", "group": "科创50", "color": "#2b6cb0"},
     {"code": "sh000852", "name": "中证1000指数", "group": "中证1000", "color": "#82c91e"},
     {"code": "sh000905", "name": "中证500指数", "group": "中证500", "color": "#495057"},
