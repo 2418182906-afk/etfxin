@@ -1,6 +1,6 @@
 {
   "classification_version": 6,
-  "updated_at": "2026-12-10T13:57:34+08:00",
+  "updated_at": "2026-12-10T22:50:51+08:00",
   "start_date": "2024-06-03",
   "end_date": "2026-12-09",
   "by_date": {
@@ -225625,7 +225625,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 2503596.68,
         "raw_unit": "万份",
         "shares_yi": 250.35966800000003
@@ -225636,7 +225636,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 93920.68,
         "raw_unit": "万份",
         "shares_yi": 9.392068
@@ -225647,7 +225647,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 5562408.77,
         "raw_unit": "万份",
         "shares_yi": 556.240877
@@ -225658,7 +225658,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 3199834.4,
         "raw_unit": "万份",
         "shares_yi": 319.98344
@@ -225669,7 +225669,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 2351544.98,
         "raw_unit": "万份",
         "shares_yi": 235.154498
@@ -225680,7 +225680,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 311038.12,
         "raw_unit": "万份",
         "shares_yi": 31.103811999999998
@@ -225691,7 +225691,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1402536.86,
         "raw_unit": "万份",
         "shares_yi": 140.25368600000002
@@ -225702,7 +225702,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1730299.22,
         "raw_unit": "万份",
         "shares_yi": 173.029922
@@ -225713,7 +225713,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 3356721.76,
         "raw_unit": "万份",
         "shares_yi": 335.672176
@@ -225724,7 +225724,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 206240.88,
         "raw_unit": "万份",
         "shares_yi": 20.624088
@@ -225735,7 +225735,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1009170.95,
         "raw_unit": "万份",
         "shares_yi": 100.91709499999999
@@ -225746,7 +225746,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 92202.94,
         "raw_unit": "万份",
         "shares_yi": 9.220294
@@ -225757,7 +225757,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 296662.17,
         "raw_unit": "万份",
         "shares_yi": 29.666217
@@ -225768,7 +225768,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 762801.37,
         "raw_unit": "万份",
         "shares_yi": 76.280137
@@ -225779,7 +225779,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 3823998.74,
         "raw_unit": "万份",
         "shares_yi": 382.399874
@@ -225790,7 +225790,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1142597.81,
         "raw_unit": "万份",
         "shares_yi": 114.259781
@@ -225801,7 +225801,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 10347566.82,
         "raw_unit": "万份",
         "shares_yi": 1034.756682
@@ -225812,7 +225812,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 692224.13,
         "raw_unit": "万份",
         "shares_yi": 69.222413
@@ -225823,7 +225823,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1150914.0,
         "raw_unit": "万份",
         "shares_yi": 115.0914
@@ -225834,7 +225834,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 5234862.81,
         "raw_unit": "万份",
         "shares_yi": 523.486281
@@ -225845,7 +225845,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:36+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 537069.79,
         "raw_unit": "万份",
         "shares_yi": 53.706979000000004
@@ -225856,7 +225856,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25418086664.0,
         "raw_unit": "份",
         "shares_yi": 254.18086664
@@ -225867,7 +225867,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 8312123357.0,
         "raw_unit": "份",
         "shares_yi": 83.12123357
@@ -225878,7 +225878,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 30825101746.0,
         "raw_unit": "份",
         "shares_yi": 308.25101746
@@ -225889,7 +225889,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25400090279.0,
         "raw_unit": "份",
         "shares_yi": 254.00090279
@@ -225900,7 +225900,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 977252663.0,
         "raw_unit": "份",
         "shares_yi": 9.77252663
@@ -225911,7 +225911,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 1494162658.0,
         "raw_unit": "份",
         "shares_yi": 14.94162658
@@ -225922,7 +225922,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4532307670.0,
         "raw_unit": "份",
         "shares_yi": 45.3230767
@@ -225933,7 +225933,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3240425606.0,
         "raw_unit": "份",
         "shares_yi": 32.40425606
@@ -225944,7 +225944,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 58605454936.0,
         "raw_unit": "份",
         "shares_yi": 586.05454936
@@ -225955,7 +225955,7 @@
         "exchange": "SZSE",
         "group": "300",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 21335616676.0,
         "raw_unit": "份",
         "shares_yi": 213.35616676
@@ -225966,7 +225966,7 @@
         "exchange": "SZSE",
         "group": "500",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3265676765.0,
         "raw_unit": "份",
         "shares_yi": 32.65676765
@@ -225977,7 +225977,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25639785113.0,
         "raw_unit": "份",
         "shares_yi": 256.39785113
@@ -225988,7 +225988,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 15192384929.0,
         "raw_unit": "份",
         "shares_yi": 151.92384929
@@ -225999,7 +225999,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-02",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 6643872820.0,
         "raw_unit": "份",
         "shares_yi": 66.4387282
@@ -226012,7 +226012,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 2526186.68,
         "raw_unit": "万份",
         "shares_yi": 252.618668
@@ -226023,7 +226023,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 93740.68,
         "raw_unit": "万份",
         "shares_yi": 9.374068
@@ -226034,7 +226034,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 5573118.77,
         "raw_unit": "万份",
         "shares_yi": 557.311877
@@ -226045,7 +226045,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 3201544.4,
         "raw_unit": "万份",
         "shares_yi": 320.15443999999997
@@ -226056,7 +226056,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 2347764.98,
         "raw_unit": "万份",
         "shares_yi": 234.776498
@@ -226067,7 +226067,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 311038.12,
         "raw_unit": "万份",
         "shares_yi": 31.103811999999998
@@ -226078,7 +226078,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1397936.86,
         "raw_unit": "万份",
         "shares_yi": 139.793686
@@ -226089,7 +226089,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1732999.22,
         "raw_unit": "万份",
         "shares_yi": 173.299922
@@ -226100,7 +226100,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 3404121.76,
         "raw_unit": "万份",
         "shares_yi": 340.412176
@@ -226111,7 +226111,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 206000.88,
         "raw_unit": "万份",
         "shares_yi": 20.600088
@@ -226122,7 +226122,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1009170.95,
         "raw_unit": "万份",
         "shares_yi": 100.91709499999999
@@ -226133,7 +226133,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 92202.94,
         "raw_unit": "万份",
         "shares_yi": 9.220294
@@ -226144,7 +226144,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 295062.17,
         "raw_unit": "万份",
         "shares_yi": 29.506217
@@ -226155,7 +226155,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 762201.37,
         "raw_unit": "万份",
         "shares_yi": 76.220137
@@ -226166,7 +226166,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 3827598.74,
         "raw_unit": "万份",
         "shares_yi": 382.759874
@@ -226177,7 +226177,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1148597.81,
         "raw_unit": "万份",
         "shares_yi": 114.85978100000001
@@ -226188,7 +226188,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 10476566.82,
         "raw_unit": "万份",
         "shares_yi": 1047.656682
@@ -226199,7 +226199,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 694324.13,
         "raw_unit": "万份",
         "shares_yi": 69.432413
@@ -226210,7 +226210,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1144314.0,
         "raw_unit": "万份",
         "shares_yi": 114.4314
@@ -226221,7 +226221,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 5265762.81,
         "raw_unit": "万份",
         "shares_yi": 526.576281
@@ -226232,7 +226232,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:38+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 543019.79,
         "raw_unit": "万份",
         "shares_yi": 54.301979
@@ -226243,7 +226243,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25169086664.0,
         "raw_unit": "份",
         "shares_yi": 251.69086664
@@ -226254,7 +226254,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 8336123357.0,
         "raw_unit": "份",
         "shares_yi": 83.36123357
@@ -226265,7 +226265,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 30858101746.0,
         "raw_unit": "份",
         "shares_yi": 308.58101746
@@ -226276,7 +226276,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25190090279.0,
         "raw_unit": "份",
         "shares_yi": 251.90090279
@@ -226287,7 +226287,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 963252663.0,
         "raw_unit": "份",
         "shares_yi": 9.63252663
@@ -226298,7 +226298,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 1454162658.0,
         "raw_unit": "份",
         "shares_yi": 14.54162658
@@ -226309,7 +226309,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4524307670.0,
         "raw_unit": "份",
         "shares_yi": 45.2430767
@@ -226320,7 +226320,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3138425606.0,
         "raw_unit": "份",
         "shares_yi": 31.38425606
@@ -226331,7 +226331,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 57817454936.0,
         "raw_unit": "份",
         "shares_yi": 578.17454936
@@ -226342,7 +226342,7 @@
         "exchange": "SZSE",
         "group": "300",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 21356316676.0,
         "raw_unit": "份",
         "shares_yi": 213.56316676
@@ -226353,7 +226353,7 @@
         "exchange": "SZSE",
         "group": "500",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3276676765.0,
         "raw_unit": "份",
         "shares_yi": 32.76676765
@@ -226364,7 +226364,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25443785113.0,
         "raw_unit": "份",
         "shares_yi": 254.43785113
@@ -226375,7 +226375,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 15352184929.0,
         "raw_unit": "份",
         "shares_yi": 153.52184929
@@ -226386,7 +226386,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-03",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 6617872820.0,
         "raw_unit": "份",
         "shares_yi": 66.1787282
@@ -226399,7 +226399,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 2488926.68,
         "raw_unit": "万份",
         "shares_yi": 248.89266800000001
@@ -226410,7 +226410,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 92300.68,
         "raw_unit": "万份",
         "shares_yi": 9.230068
@@ -226421,7 +226421,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 5793438.77,
         "raw_unit": "万份",
         "shares_yi": 579.3438769999999
@@ -226432,7 +226432,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 3367864.4,
         "raw_unit": "万份",
         "shares_yi": 336.78643999999997
@@ -226443,7 +226443,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 2344344.98,
         "raw_unit": "万份",
         "shares_yi": 234.434498
@@ -226454,7 +226454,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 311338.12,
         "raw_unit": "万份",
         "shares_yi": 31.133812
@@ -226465,7 +226465,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1455576.86,
         "raw_unit": "万份",
         "shares_yi": 145.55768600000002
@@ -226476,7 +226476,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1720999.22,
         "raw_unit": "万份",
         "shares_yi": 172.099922
@@ -226487,7 +226487,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 3311921.76,
         "raw_unit": "万份",
         "shares_yi": 331.19217599999996
@@ -226498,7 +226498,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 203280.88,
         "raw_unit": "万份",
         "shares_yi": 20.328088
@@ -226509,7 +226509,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1009170.95,
         "raw_unit": "万份",
         "shares_yi": 100.91709499999999
@@ -226520,7 +226520,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 92202.94,
         "raw_unit": "万份",
         "shares_yi": 9.220294
@@ -226531,7 +226531,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 286662.17,
         "raw_unit": "万份",
         "shares_yi": 28.666217
@@ -226542,7 +226542,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 760101.37,
         "raw_unit": "万份",
         "shares_yi": 76.010137
@@ -226553,7 +226553,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 3788298.74,
         "raw_unit": "万份",
         "shares_yi": 378.829874
@@ -226564,7 +226564,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1126097.81,
         "raw_unit": "万份",
         "shares_yi": 112.60978100000001
@@ -226575,7 +226575,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 10418366.82,
         "raw_unit": "万份",
         "shares_yi": 1041.836682
@@ -226586,7 +226586,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 687424.13,
         "raw_unit": "万份",
         "shares_yi": 68.742413
@@ -226597,7 +226597,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 1121514.0,
         "raw_unit": "万份",
         "shares_yi": 112.1514
@@ -226608,7 +226608,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 5737362.81,
         "raw_unit": "万份",
         "shares_yi": 573.736281
@@ -226619,7 +226619,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:54+08:00",
         "raw_shares": 532169.79,
         "raw_unit": "万份",
         "shares_yi": 53.216979
@@ -226630,7 +226630,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 24821086664.0,
         "raw_unit": "份",
         "shares_yi": 248.21086664
@@ -226641,7 +226641,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 8300123357.0,
         "raw_unit": "份",
         "shares_yi": 83.00123357
@@ -226652,7 +226652,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 30468101746.0,
         "raw_unit": "份",
         "shares_yi": 304.68101746
@@ -226663,7 +226663,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 24956090279.0,
         "raw_unit": "份",
         "shares_yi": 249.56090279
@@ -226674,7 +226674,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 901252663.0,
         "raw_unit": "份",
         "shares_yi": 9.01252663
@@ -226685,7 +226685,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 1390162658.0,
         "raw_unit": "份",
         "shares_yi": 13.90162658
@@ -226696,7 +226696,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4546307670.0,
         "raw_unit": "份",
         "shares_yi": 45.4630767
@@ -226707,7 +226707,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 2838425606.0,
         "raw_unit": "份",
         "shares_yi": 28.38425606
@@ -226718,7 +226718,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 58493454936.0,
         "raw_unit": "份",
         "shares_yi": 584.93454936
@@ -226729,7 +226729,7 @@
         "exchange": "SZSE",
         "group": "300",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 21288816676.0,
         "raw_unit": "份",
         "shares_yi": 212.88816676
@@ -226740,7 +226740,7 @@
         "exchange": "SZSE",
         "group": "500",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3191676765.0,
         "raw_unit": "份",
         "shares_yi": 31.91676765
@@ -226751,7 +226751,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25725785113.0,
         "raw_unit": "份",
         "shares_yi": 257.25785113
@@ -226762,7 +226762,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 15549384929.0,
         "raw_unit": "份",
         "shares_yi": 155.49384929
@@ -226773,7 +226773,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-04",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 6711872820.0,
         "raw_unit": "份",
         "shares_yi": 67.1187282
@@ -226786,7 +226786,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 2521326.68,
         "raw_unit": "万份",
         "shares_yi": 252.13266800000002
@@ -226797,7 +226797,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 94640.68,
         "raw_unit": "万份",
         "shares_yi": 9.464068
@@ -226808,7 +226808,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 5967138.77,
         "raw_unit": "万份",
         "shares_yi": 596.7138769999999
@@ -226819,7 +226819,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 3375244.4,
         "raw_unit": "万份",
         "shares_yi": 337.52443999999997
@@ -226830,7 +226830,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 2346054.98,
         "raw_unit": "万份",
         "shares_yi": 234.605498
@@ -226841,7 +226841,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 311938.12,
         "raw_unit": "万份",
         "shares_yi": 31.193812
@@ -226852,7 +226852,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 1447176.86,
         "raw_unit": "万份",
         "shares_yi": 144.71768600000001
@@ -226863,7 +226863,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 1723999.22,
         "raw_unit": "万份",
         "shares_yi": 172.399922
@@ -226874,7 +226874,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 3315921.76,
         "raw_unit": "万份",
         "shares_yi": 331.592176
@@ -226885,7 +226885,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 203760.88,
         "raw_unit": "万份",
         "shares_yi": 20.376088
@@ -226896,7 +226896,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 1009170.95,
         "raw_unit": "万份",
         "shares_yi": 100.91709499999999
@@ -226907,7 +226907,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 92202.94,
         "raw_unit": "万份",
         "shares_yi": 9.220294
@@ -226918,7 +226918,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 289862.17,
         "raw_unit": "万份",
         "shares_yi": 28.986217
@@ -226929,7 +226929,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 761001.37,
         "raw_unit": "万份",
         "shares_yi": 76.100137
@@ -226940,7 +226940,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 3753498.74,
         "raw_unit": "万份",
         "shares_yi": 375.349874
@@ -226951,7 +226951,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 1103897.81,
         "raw_unit": "万份",
         "shares_yi": 110.389781
@@ -226962,7 +226962,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 10397366.82,
         "raw_unit": "万份",
         "shares_yi": 1039.736682
@@ -226973,7 +226973,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 689524.13,
         "raw_unit": "万份",
         "shares_yi": 68.952413
@@ -226984,7 +226984,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 1121514.0,
         "raw_unit": "万份",
         "shares_yi": 112.1514
@@ -226995,7 +226995,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 5745762.81,
         "raw_unit": "万份",
         "shares_yi": 574.576281
@@ -227006,7 +227006,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:40+08:00",
+        "fetched_at": "2026-12-10T22:50:53+08:00",
         "raw_shares": 516769.79,
         "raw_unit": "万份",
         "shares_yi": 51.676978999999996
@@ -227017,7 +227017,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25016086664.0,
         "raw_unit": "份",
         "shares_yi": 250.16086664
@@ -227028,7 +227028,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 8354123357.0,
         "raw_unit": "份",
         "shares_yi": 83.54123357
@@ -227039,7 +227039,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 30135101746.0,
         "raw_unit": "份",
         "shares_yi": 301.35101746
@@ -227050,7 +227050,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25100090279.0,
         "raw_unit": "份",
         "shares_yi": 251.00090279
@@ -227061,7 +227061,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 909252663.0,
         "raw_unit": "份",
         "shares_yi": 9.09252663
@@ -227072,7 +227072,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 1412162658.0,
         "raw_unit": "份",
         "shares_yi": 14.12162658
@@ -227083,7 +227083,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4663307670.0,
         "raw_unit": "份",
         "shares_yi": 46.6330767
@@ -227094,7 +227094,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 2814425606.0,
         "raw_unit": "份",
         "shares_yi": 28.14425606
@@ -227105,7 +227105,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 59989454936.0,
         "raw_unit": "份",
         "shares_yi": 599.89454936
@@ -227116,7 +227116,7 @@
         "exchange": "SZSE",
         "group": "300",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 21330216676.0,
         "raw_unit": "份",
         "shares_yi": 213.30216676
@@ -227127,7 +227127,7 @@
         "exchange": "SZSE",
         "group": "500",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3246676765.0,
         "raw_unit": "份",
         "shares_yi": 32.46676765
@@ -227138,7 +227138,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25669785113.0,
         "raw_unit": "份",
         "shares_yi": 256.69785113
@@ -227149,7 +227149,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 15619084929.0,
         "raw_unit": "份",
         "shares_yi": 156.19084929
@@ -227160,7 +227160,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-07",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 6789872820.0,
         "raw_unit": "份",
         "shares_yi": 67.8987282
@@ -227173,7 +227173,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 2492166.68,
         "raw_unit": "万份",
         "shares_yi": 249.21666800000003
@@ -227184,7 +227184,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 94550.68,
         "raw_unit": "万份",
         "shares_yi": 9.455067999999999
@@ -227195,7 +227195,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 5945358.77,
         "raw_unit": "万份",
         "shares_yi": 594.5358769999999
@@ -227206,7 +227206,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 3359494.4,
         "raw_unit": "万份",
         "shares_yi": 335.94944
@@ -227217,7 +227217,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 2347494.98,
         "raw_unit": "万份",
         "shares_yi": 234.749498
@@ -227228,7 +227228,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 311938.12,
         "raw_unit": "万份",
         "shares_yi": 31.193812
@@ -227239,7 +227239,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1457816.86,
         "raw_unit": "万份",
         "shares_yi": 145.781686
@@ -227250,7 +227250,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1724299.22,
         "raw_unit": "万份",
         "shares_yi": 172.429922
@@ -227261,7 +227261,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 3406121.76,
         "raw_unit": "万份",
         "shares_yi": 340.612176
@@ -227272,7 +227272,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 205200.88,
         "raw_unit": "万份",
         "shares_yi": 20.520088
@@ -227283,7 +227283,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1009170.95,
         "raw_unit": "万份",
         "shares_yi": 100.91709499999999
@@ -227294,7 +227294,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 92202.94,
         "raw_unit": "万份",
         "shares_yi": 9.220294
@@ -227305,7 +227305,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 317462.17,
         "raw_unit": "万份",
         "shares_yi": 31.746216999999998
@@ -227316,7 +227316,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 759801.37,
         "raw_unit": "万份",
         "shares_yi": 75.980137
@@ -227327,7 +227327,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 3711198.74,
         "raw_unit": "万份",
         "shares_yi": 371.11987400000004
@@ -227338,7 +227338,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1104797.81,
         "raw_unit": "万份",
         "shares_yi": 110.479781
@@ -227349,7 +227349,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 10377866.82,
         "raw_unit": "万份",
         "shares_yi": 1037.786682
@@ -227360,7 +227360,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 684124.13,
         "raw_unit": "万份",
         "shares_yi": 68.412413
@@ -227371,7 +227371,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 1111314.0,
         "raw_unit": "万份",
         "shares_yi": 111.1314
@@ -227382,7 +227382,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 5873262.81,
         "raw_unit": "万份",
         "shares_yi": 587.326281
@@ -227393,7 +227393,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:39+08:00",
+        "fetched_at": "2026-12-10T22:50:55+08:00",
         "raw_shares": 519219.79,
         "raw_unit": "万份",
         "shares_yi": 51.921979
@@ -227404,7 +227404,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 24824086664.0,
         "raw_unit": "份",
         "shares_yi": 248.24086664
@@ -227415,7 +227415,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 8354123357.0,
         "raw_unit": "份",
         "shares_yi": 83.54123357
@@ -227426,7 +227426,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 30012101746.0,
         "raw_unit": "份",
         "shares_yi": 300.12101746
@@ -227437,7 +227437,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 24926090279.0,
         "raw_unit": "份",
         "shares_yi": 249.26090279
@@ -227448,7 +227448,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 975252663.0,
         "raw_unit": "份",
         "shares_yi": 9.75252663
@@ -227459,7 +227459,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 1462162658.0,
         "raw_unit": "份",
         "shares_yi": 14.62162658
@@ -227470,7 +227470,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4666307670.0,
         "raw_unit": "份",
         "shares_yi": 46.6630767
@@ -227481,7 +227481,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3093425606.0,
         "raw_unit": "份",
         "shares_yi": 30.93425606
@@ -227492,7 +227492,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 59938454936.0,
         "raw_unit": "份",
         "shares_yi": 599.38454936
@@ -227503,7 +227503,7 @@
         "exchange": "SZSE",
         "group": "300",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 21306816676.0,
         "raw_unit": "份",
         "shares_yi": 213.06816676
@@ -227514,7 +227514,7 @@
         "exchange": "SZSE",
         "group": "500",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 3281676765.0,
         "raw_unit": "份",
         "shares_yi": 32.81676765
@@ -227525,7 +227525,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25664785113.0,
         "raw_unit": "份",
         "shares_yi": 256.64785113
@@ -227536,7 +227536,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 15581684929.0,
         "raw_unit": "份",
         "shares_yi": 155.81684929
@@ -227547,7 +227547,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-08",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 6811872820.0,
         "raw_unit": "份",
         "shares_yi": 68.1187282
@@ -227560,7 +227560,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 2485326.68,
         "raw_unit": "万份",
         "shares_yi": 248.53266800000003
@@ -227571,7 +227571,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 93470.68,
         "raw_unit": "万份",
         "shares_yi": 9.347068
@@ -227582,7 +227582,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 5934648.77,
         "raw_unit": "万份",
         "shares_yi": 593.464877
@@ -227593,7 +227593,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 3354904.4,
         "raw_unit": "万份",
         "shares_yi": 335.49044
@@ -227604,7 +227604,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 2345604.98,
         "raw_unit": "万份",
         "shares_yi": 234.560498
@@ -227615,7 +227615,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 311938.12,
         "raw_unit": "万份",
         "shares_yi": 31.193812
@@ -227626,7 +227626,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 1428976.86,
         "raw_unit": "万份",
         "shares_yi": 142.89768600000002
@@ -227637,7 +227637,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 1714699.22,
         "raw_unit": "万份",
         "shares_yi": 171.469922
@@ -227648,7 +227648,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 3296721.76,
         "raw_unit": "万份",
         "shares_yi": 329.672176
@@ -227659,7 +227659,7 @@
         "exchange": "SSE",
         "group": "500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 203360.88,
         "raw_unit": "万份",
         "shares_yi": 20.336088
@@ -227670,7 +227670,7 @@
         "exchange": "SSE",
         "group": "300",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 1009170.95,
         "raw_unit": "万份",
         "shares_yi": 100.91709499999999
@@ -227681,7 +227681,7 @@
         "exchange": "SSE",
         "group": "50",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 92202.94,
         "raw_unit": "万份",
         "shares_yi": 9.220294
@@ -227692,7 +227692,7 @@
         "exchange": "SSE",
         "group": "1000",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 308862.17,
         "raw_unit": "万份",
         "shares_yi": 30.886217
@@ -227703,7 +227703,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 756801.37,
         "raw_unit": "万份",
         "shares_yi": 75.680137
@@ -227714,7 +227714,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 3704298.74,
         "raw_unit": "万份",
         "shares_yi": 370.42987400000004
@@ -227725,7 +227725,7 @@
         "exchange": "SSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 1101497.81,
         "raw_unit": "万份",
         "shares_yi": 110.149781
@@ -227736,7 +227736,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 10253366.82,
         "raw_unit": "万份",
         "shares_yi": 1025.336682
@@ -227747,7 +227747,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 683524.13,
         "raw_unit": "万份",
         "shares_yi": 68.352413
@@ -227758,7 +227758,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 1093314.0,
         "raw_unit": "万份",
         "shares_yi": 109.3314
@@ -227769,7 +227769,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 6315762.81,
         "raw_unit": "万份",
         "shares_yi": 631.576281
@@ -227780,7 +227780,7 @@
         "exchange": "SSE",
         "group": "STAR",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:41+08:00",
+        "fetched_at": "2026-12-10T22:50:56+08:00",
         "raw_shares": 516419.79,
         "raw_unit": "万份",
         "shares_yi": 51.641979
@@ -227791,7 +227791,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 24602086664.0,
         "raw_unit": "份",
         "shares_yi": 246.02086664
@@ -227802,7 +227802,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 8315123357.0,
         "raw_unit": "份",
         "shares_yi": 83.15123357
@@ -227813,7 +227813,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 29826101746.0,
         "raw_unit": "份",
         "shares_yi": 298.26101746
@@ -227824,7 +227824,7 @@
         "exchange": "SZSE",
         "group": "A500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 24731090279.0,
         "raw_unit": "份",
         "shares_yi": 247.31090279
@@ -227835,7 +227835,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 929252663.0,
         "raw_unit": "份",
         "shares_yi": 9.29252663
@@ -227846,7 +227846,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 1400162658.0,
         "raw_unit": "份",
         "shares_yi": 14.00162658
@@ -227857,7 +227857,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4724307670.0,
         "raw_unit": "份",
         "shares_yi": 47.2430767
@@ -227868,7 +227868,7 @@
         "exchange": "SZSE",
         "group": "1000",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 2781425606.0,
         "raw_unit": "份",
         "shares_yi": 27.81425606
@@ -227879,7 +227879,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 59937454936.0,
         "raw_unit": "份",
         "shares_yi": 599.37454936
@@ -227890,7 +227890,7 @@
         "exchange": "SZSE",
         "group": "300",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 21283416676.0,
         "raw_unit": "份",
         "shares_yi": 212.83416676
@@ -227901,7 +227901,7 @@
         "exchange": "SZSE",
         "group": "500",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 4889676765.0,
         "raw_unit": "份",
         "shares_yi": 48.89676765
@@ -227912,7 +227912,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 25787785113.0,
         "raw_unit": "份",
         "shares_yi": 257.87785113
@@ -227923,7 +227923,7 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 16892384929.0,
         "raw_unit": "份",
         "shares_yi": 168.92384929
@@ -227934,15 +227934,251 @@
         "exchange": "SZSE",
         "group": "CHINEXT",
         "data_date": "2026-12-09",
-        "fetched_at": "2026-12-10T13:57:42+08:00",
+        "fetched_at": "2026-12-10T22:51:01+08:00",
         "raw_shares": 6869872820.0,
         "raw_unit": "份",
         "shares_yi": 68.6987282
       }
     }
   },
-  "pending_rows": {},
-  "partial_dates": [],
+  "pending_rows": {
+    "2026-12-10": {
+      "510050": {
+        "code": "510050",
+        "name": "50ETF",
+        "exchange": "SSE",
+        "group": "50",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 2504946.68,
+        "raw_unit": "万份",
+        "shares_yi": 250.49466800000002
+      },
+      "510100": {
+        "code": "510100",
+        "name": "SZ50ETF",
+        "exchange": "SSE",
+        "group": "50",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 92480.68,
+        "raw_unit": "万份",
+        "shares_yi": 9.248068
+      },
+      "510300": {
+        "code": "510300",
+        "name": "300ETF",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 5944728.77,
+        "raw_unit": "万份",
+        "shares_yi": 594.4728769999999
+      },
+      "510310": {
+        "code": "510310",
+        "name": "HS300ETF",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 3356254.4,
+        "raw_unit": "万份",
+        "shares_yi": 335.62543999999997
+      },
+      "510330": {
+        "code": "510330",
+        "name": "华夏300",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 2346774.98,
+        "raw_unit": "万份",
+        "shares_yi": 234.67749799999999
+      },
+      "510360": {
+        "code": "510360",
+        "name": "广发300",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 311938.12,
+        "raw_unit": "万份",
+        "shares_yi": 31.193812
+      },
+      "510500": {
+        "code": "510500",
+        "name": "500ETF",
+        "exchange": "SSE",
+        "group": "500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 1439016.86,
+        "raw_unit": "万份",
+        "shares_yi": 143.901686
+      },
+      "512050": {
+        "code": "512050",
+        "name": "A500E",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 1720099.22,
+        "raw_unit": "万份",
+        "shares_yi": 172.009922
+      },
+      "512100": {
+        "code": "512100",
+        "name": "1000ETF",
+        "exchange": "SSE",
+        "group": "1000",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 3301121.76,
+        "raw_unit": "万份",
+        "shares_yi": 330.112176
+      },
+      "512500": {
+        "code": "512500",
+        "name": "中证500",
+        "exchange": "SSE",
+        "group": "500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 204720.88,
+        "raw_unit": "万份",
+        "shares_yi": 20.472088
+      },
+      "515330": {
+        "code": "515330",
+        "name": "天弘300",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 1008870.95,
+        "raw_unit": "万份",
+        "shares_yi": 100.887095
+      },
+      "530000": {
+        "code": "530000",
+        "name": "50ETF基",
+        "exchange": "SSE",
+        "group": "50",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 92202.94,
+        "raw_unit": "万份",
+        "shares_yi": 9.220294
+      },
+      "560010": {
+        "code": "560010",
+        "name": "1000基金",
+        "exchange": "SSE",
+        "group": "1000",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 317262.17,
+        "raw_unit": "万份",
+        "shares_yi": 31.726217
+      },
+      "563220": {
+        "code": "563220",
+        "name": "A500富国",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 756801.37,
+        "raw_unit": "万份",
+        "shares_yi": 75.680137
+      },
+      "563360": {
+        "code": "563360",
+        "name": "A500基金",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 3742398.74,
+        "raw_unit": "万份",
+        "shares_yi": 374.23987400000004
+      },
+      "563800": {
+        "code": "563800",
+        "name": "A500龙头",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 1104497.81,
+        "raw_unit": "万份",
+        "shares_yi": 110.449781
+      },
+      "588000": {
+        "code": "588000",
+        "name": "科创50",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 10351166.82,
+        "raw_unit": "万份",
+        "shares_yi": 1035.116682
+      },
+      "588050": {
+        "code": "588050",
+        "name": "科创ETF",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 684124.13,
+        "raw_unit": "万份",
+        "shares_yi": 68.412413
+      },
+      "588060": {
+        "code": "588060",
+        "name": "上证科创",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 1101114.0,
+        "raw_unit": "万份",
+        "shares_yi": 110.1114
+      },
+      "588080": {
+        "code": "588080",
+        "name": "科创板50",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 6319062.81,
+        "raw_unit": "万份",
+        "shares_yi": 631.9062809999999
+      },
+      "588220": {
+        "code": "588220",
+        "name": "科创100F",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-10T22:51:00+08:00",
+        "raw_shares": 528669.79,
+        "raw_unit": "万份",
+        "shares_yi": 52.866979
+      }
+    }
+  },
+  "partial_dates": [
+    "2026-12-10"
+  ],
   "trading_dates": [
     "2024-06-03",
     "2024-06-04",
@@ -228556,11 +228792,12 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "history_queue": [],
   "history_full": false,
-  "last_attempt": "2026-12-10T13:57:34+08:00",
+  "last_attempt": "2026-12-10T22:50:51+08:00",
   "groups": [
     {
       "id": "50",
