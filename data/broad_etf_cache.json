@@ -1,8 +1,8 @@
 {
   "classification_version": 6,
-  "updated_at": "2026-12-18T13:53:01+08:00",
+  "updated_at": "2026-12-19T13:42:51+08:00",
   "start_date": "2024-06-03",
-  "end_date": "2026-12-17",
+  "end_date": "2026-12-18",
   "by_date": {
     "2024-06-03": {
       "510050": {
@@ -230261,10 +230261,1341 @@
         "raw_unit": "份",
         "shares_yi": 69.9787282
       }
+    },
+    "2026-12-18": {
+      "510050": {
+        "code": "510050",
+        "name": "50ETF",
+        "exchange": "SSE",
+        "group": "50",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 2519166.68,
+        "raw_unit": "万份",
+        "shares_yi": 251.91666800000002
+      },
+      "510100": {
+        "code": "510100",
+        "name": "SZ50ETF",
+        "exchange": "SSE",
+        "group": "50",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 89780.68,
+        "raw_unit": "万份",
+        "shares_yi": 8.978067999999999
+      },
+      "510300": {
+        "code": "510300",
+        "name": "300ETF",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 6349008.77,
+        "raw_unit": "万份",
+        "shares_yi": 634.9008769999999
+      },
+      "510310": {
+        "code": "510310",
+        "name": "HS300ETF",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 3361294.4,
+        "raw_unit": "万份",
+        "shares_yi": 336.12944
+      },
+      "510330": {
+        "code": "510330",
+        "name": "华夏300",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 2340474.98,
+        "raw_unit": "万份",
+        "shares_yi": 234.047498
+      },
+      "510360": {
+        "code": "510360",
+        "name": "广发300",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 302338.12,
+        "raw_unit": "万份",
+        "shares_yi": 30.233812
+      },
+      "510500": {
+        "code": "510500",
+        "name": "500ETF",
+        "exchange": "SSE",
+        "group": "500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 1456896.86,
+        "raw_unit": "万份",
+        "shares_yi": 145.68968600000002
+      },
+      "512050": {
+        "code": "512050",
+        "name": "A500E",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 1713499.22,
+        "raw_unit": "万份",
+        "shares_yi": 171.349922
+      },
+      "512100": {
+        "code": "512100",
+        "name": "1000ETF",
+        "exchange": "SSE",
+        "group": "1000",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 3256921.76,
+        "raw_unit": "万份",
+        "shares_yi": 325.69217599999996
+      },
+      "512500": {
+        "code": "512500",
+        "name": "中证500",
+        "exchange": "SSE",
+        "group": "500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 304320.88,
+        "raw_unit": "万份",
+        "shares_yi": 30.432088
+      },
+      "515330": {
+        "code": "515330",
+        "name": "天弘300",
+        "exchange": "SSE",
+        "group": "300",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 1008270.95,
+        "raw_unit": "万份",
+        "shares_yi": 100.827095
+      },
+      "530000": {
+        "code": "530000",
+        "name": "50ETF基",
+        "exchange": "SSE",
+        "group": "50",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 92102.94,
+        "raw_unit": "万份",
+        "shares_yi": 9.210294000000001
+      },
+      "560010": {
+        "code": "560010",
+        "name": "1000基金",
+        "exchange": "SSE",
+        "group": "1000",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 756262.17,
+        "raw_unit": "万份",
+        "shares_yi": 75.62621700000001
+      },
+      "563220": {
+        "code": "563220",
+        "name": "A500富国",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 740901.37,
+        "raw_unit": "万份",
+        "shares_yi": 74.090137
+      },
+      "563360": {
+        "code": "563360",
+        "name": "A500基金",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 3693798.74,
+        "raw_unit": "万份",
+        "shares_yi": 369.37987400000003
+      },
+      "563800": {
+        "code": "563800",
+        "name": "A500龙头",
+        "exchange": "SSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 1133897.81,
+        "raw_unit": "万份",
+        "shares_yi": 113.389781
+      },
+      "588000": {
+        "code": "588000",
+        "name": "科创50",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 10598366.82,
+        "raw_unit": "万份",
+        "shares_yi": 1059.836682
+      },
+      "588050": {
+        "code": "588050",
+        "name": "科创ETF",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 676924.13,
+        "raw_unit": "万份",
+        "shares_yi": 67.692413
+      },
+      "588060": {
+        "code": "588060",
+        "name": "上证科创",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 1125114.0,
+        "raw_unit": "万份",
+        "shares_yi": 112.5114
+      },
+      "588080": {
+        "code": "588080",
+        "name": "科创板50",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 7588362.81,
+        "raw_unit": "万份",
+        "shares_yi": 758.836281
+      },
+      "588220": {
+        "code": "588220",
+        "name": "科创100F",
+        "exchange": "SSE",
+        "group": "STAR",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:02+08:00",
+        "raw_shares": 522019.79,
+        "raw_unit": "万份",
+        "shares_yi": 52.201978999999994
+      },
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24920086664.0,
+        "raw_unit": "份",
+        "shares_yi": 249.20086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8306123357.0,
+        "raw_unit": "份",
+        "shares_yi": 83.06123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 29280101746.0,
+        "raw_unit": "份",
+        "shares_yi": 292.80101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24539090279.0,
+        "raw_unit": "份",
+        "shares_yi": 245.39090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1095252663.0,
+        "raw_unit": "份",
+        "shares_yi": 10.95252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1474162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.74162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4772307670.0,
+        "raw_unit": "份",
+        "shares_yi": 47.7230767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 3054425606.0,
+        "raw_unit": "份",
+        "shares_yi": 30.54425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 63274454936.0,
+        "raw_unit": "份",
+        "shares_yi": 632.74454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21312216676.0,
+        "raw_unit": "份",
+        "shares_yi": 213.12216676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6403676765.0,
+        "raw_unit": "份",
+        "shares_yi": 64.03676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25919785113.0,
+        "raw_unit": "份",
+        "shares_yi": 259.19785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 17159284929.0,
+        "raw_unit": "份",
+        "shares_yi": 171.59284929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-18",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 7087872820.0,
+        "raw_unit": "份",
+        "shares_yi": 70.8787282
+      }
     }
   },
-  "pending_rows": {},
-  "partial_dates": [],
+  "pending_rows": {
+    "2026-12-10": {
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24644086664.0,
+        "raw_unit": "份",
+        "shares_yi": 246.44086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8330123357.0,
+        "raw_unit": "份",
+        "shares_yi": 83.30123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 30093101746.0,
+        "raw_unit": "份",
+        "shares_yi": 300.93101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24911090279.0,
+        "raw_unit": "份",
+        "shares_yi": 249.11090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 979252663.0,
+        "raw_unit": "份",
+        "shares_yi": 9.79252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1466162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.66162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4696307670.0,
+        "raw_unit": "份",
+        "shares_yi": 46.9630767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 2712425606.0,
+        "raw_unit": "份",
+        "shares_yi": 27.12425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 59680454936.0,
+        "raw_unit": "份",
+        "shares_yi": 596.80454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21302316676.0,
+        "raw_unit": "份",
+        "shares_yi": 213.02316676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 5044676765.0,
+        "raw_unit": "份",
+        "shares_yi": 50.44676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25670785113.0,
+        "raw_unit": "份",
+        "shares_yi": 256.70785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 16727484929.0,
+        "raw_unit": "份",
+        "shares_yi": 167.27484929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-10",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6821872820.0,
+        "raw_unit": "份",
+        "shares_yi": 68.2187282
+      }
+    },
+    "2026-12-11": {
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25640086664.0,
+        "raw_unit": "份",
+        "shares_yi": 256.40086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8426123357.0,
+        "raw_unit": "份",
+        "shares_yi": 84.26123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 30666101746.0,
+        "raw_unit": "份",
+        "shares_yi": 306.66101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25130090279.0,
+        "raw_unit": "份",
+        "shares_yi": 251.30090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 991252663.0,
+        "raw_unit": "份",
+        "shares_yi": 9.91252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1466162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.66162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4730307670.0,
+        "raw_unit": "份",
+        "shares_yi": 47.3030767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 2769425606.0,
+        "raw_unit": "份",
+        "shares_yi": 27.69425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 62027454936.0,
+        "raw_unit": "份",
+        "shares_yi": 620.27454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21314916676.0,
+        "raw_unit": "份",
+        "shares_yi": 213.14916676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 5051676765.0,
+        "raw_unit": "份",
+        "shares_yi": 50.51676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25689785113.0,
+        "raw_unit": "份",
+        "shares_yi": 256.89785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 16759784929.0,
+        "raw_unit": "份",
+        "shares_yi": 167.59784929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-11",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6823872820.0,
+        "raw_unit": "份",
+        "shares_yi": 68.2387282
+      }
+    },
+    "2026-12-14": {
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25433086664.0,
+        "raw_unit": "份",
+        "shares_yi": 254.33086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8396123357.0,
+        "raw_unit": "份",
+        "shares_yi": 83.96123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 30366101746.0,
+        "raw_unit": "份",
+        "shares_yi": 303.66101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24959090279.0,
+        "raw_unit": "份",
+        "shares_yi": 249.59090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 961252663.0,
+        "raw_unit": "份",
+        "shares_yi": 9.61252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1438162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.38162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4748307670.0,
+        "raw_unit": "份",
+        "shares_yi": 47.4830767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 2700425606.0,
+        "raw_unit": "份",
+        "shares_yi": 27.00425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 62747454936.0,
+        "raw_unit": "份",
+        "shares_yi": 627.47454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21291516676.0,
+        "raw_unit": "份",
+        "shares_yi": 212.91516676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 5026676765.0,
+        "raw_unit": "份",
+        "shares_yi": 50.26676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25874785113.0,
+        "raw_unit": "份",
+        "shares_yi": 258.74785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 16899184929.0,
+        "raw_unit": "份",
+        "shares_yi": 168.99184929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-14",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6897872820.0,
+        "raw_unit": "份",
+        "shares_yi": 68.9787282
+      }
+    },
+    "2026-12-15": {
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25430086664.0,
+        "raw_unit": "份",
+        "shares_yi": 254.30086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8441123357.0,
+        "raw_unit": "份",
+        "shares_yi": 84.41123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 30249101746.0,
+        "raw_unit": "份",
+        "shares_yi": 302.49101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24962090279.0,
+        "raw_unit": "份",
+        "shares_yi": 249.62090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 987252663.0,
+        "raw_unit": "份",
+        "shares_yi": 9.87252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1422162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.22162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4769307670.0,
+        "raw_unit": "份",
+        "shares_yi": 47.6930767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 2787425606.0,
+        "raw_unit": "份",
+        "shares_yi": 27.87425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 62784454936.0,
+        "raw_unit": "份",
+        "shares_yi": 627.84454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21292416676.0,
+        "raw_unit": "份",
+        "shares_yi": 212.92416676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 5597676765.0,
+        "raw_unit": "份",
+        "shares_yi": 55.97676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25960785113.0,
+        "raw_unit": "份",
+        "shares_yi": 259.60785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 16907684929.0,
+        "raw_unit": "份",
+        "shares_yi": 169.07684929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-15",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6935872820.0,
+        "raw_unit": "份",
+        "shares_yi": 69.3587282
+      }
+    },
+    "2026-12-16": {
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25406086664.0,
+        "raw_unit": "份",
+        "shares_yi": 254.06086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8306123357.0,
+        "raw_unit": "份",
+        "shares_yi": 83.06123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 30009101746.0,
+        "raw_unit": "份",
+        "shares_yi": 300.09101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24761090279.0,
+        "raw_unit": "份",
+        "shares_yi": 247.61090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1081252663.0,
+        "raw_unit": "份",
+        "shares_yi": 10.81252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1498162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.98162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4711307670.0,
+        "raw_unit": "份",
+        "shares_yi": 47.1130767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 3174425606.0,
+        "raw_unit": "份",
+        "shares_yi": 31.74425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 62654454936.0,
+        "raw_unit": "份",
+        "shares_yi": 626.54454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21335616676.0,
+        "raw_unit": "份",
+        "shares_yi": 213.35616676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6485676765.0,
+        "raw_unit": "份",
+        "shares_yi": 64.85676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25748785113.0,
+        "raw_unit": "份",
+        "shares_yi": 257.48785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 16763184929.0,
+        "raw_unit": "份",
+        "shares_yi": 167.63184929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-16",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6975872820.0,
+        "raw_unit": "份",
+        "shares_yi": 69.7587282
+      }
+    },
+    "2026-12-17": {
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25367086664.0,
+        "raw_unit": "份",
+        "shares_yi": 253.67086664
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 8258123357.0,
+        "raw_unit": "份",
+        "shares_yi": 82.58123357
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 29886101746.0,
+        "raw_unit": "份",
+        "shares_yi": 298.86101746
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 24662090279.0,
+        "raw_unit": "份",
+        "shares_yi": 246.62090279
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1085252663.0,
+        "raw_unit": "份",
+        "shares_yi": 10.85252663
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 1498162658.0,
+        "raw_unit": "份",
+        "shares_yi": 14.98162658
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 4693307670.0,
+        "raw_unit": "份",
+        "shares_yi": 46.9330767
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 3186425606.0,
+        "raw_unit": "份",
+        "shares_yi": 31.86425606
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 62689454936.0,
+        "raw_unit": "份",
+        "shares_yi": 626.89454936
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 21338316676.0,
+        "raw_unit": "份",
+        "shares_yi": 213.38316676
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6486676765.0,
+        "raw_unit": "份",
+        "shares_yi": 64.86676765
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 25726785113.0,
+        "raw_unit": "份",
+        "shares_yi": 257.26785113
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 16739384929.0,
+        "raw_unit": "份",
+        "shares_yi": 167.39384929
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "data_date": "2026-12-17",
+        "fetched_at": "2026-12-19T13:43:08+08:00",
+        "raw_shares": 6997872820.0,
+        "raw_unit": "份",
+        "shares_yi": 69.9787282
+      }
+    }
+  },
+  "partial_dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
   "trading_dates": [
     "2024-06-03",
     "2024-06-04",
@@ -230884,11 +232215,12 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "history_queue": [],
   "history_full": false,
-  "last_attempt": "2026-12-18T13:53:01+08:00",
+  "last_attempt": "2026-12-19T13:42:51+08:00",
   "groups": [
     {
       "id": "50",
@@ -230926,6 +232258,13 @@
       "color": "#e03131"
     }
   ],
-  "errors": [],
+  "errors": [
+    "SSE 2026-12-10: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "SSE 2026-12-11: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "SSE 2026-12-14: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "SSE 2026-12-15: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "SSE 2026-12-16: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "SSE 2026-12-17: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  ],
   "source": "上海证券交易所、深圳证券交易所公开ETF份额披露"
 }
