@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 04:55:35",
+  "updated_at": "2026-12-24 14:41:33",
   "start_date": "2024-01-02",
   "end_date": "2026-12-23",
   "total_days": 721,
@@ -70451,7 +70451,7 @@
     "market_value_date": "2026-12-23",
     "expected_total": 35,
     "observed_total": 35,
-    "updated_at": "2026-12-24T04:55:20+08:00",
+    "updated_at": "2026-12-24T14:41:15+08:00",
     "source": "上海证券交易所、深圳证券交易所公开ETF份额披露",
     "errors": [],
     "pending": [],
